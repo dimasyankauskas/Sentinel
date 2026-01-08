@@ -66,7 +66,7 @@ Sentinel runs as a **Python Overlay** inside your existing project.
 
 1. **Clone the Sentinel Dev Kit:**
 ```bash
-git clone https://github.com/your-repo/sentinel.git
+git clone https://github.com/dimasyankauskas/Sentinel.git
 cd sentinel
 ```
 
